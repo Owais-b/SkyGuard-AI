@@ -1,0 +1,8 @@
+path: C:\Users\User\Desktop\3rd project\SkyGuard_AI_Internship_Project\bird_drone_ai\data\detection
+train: train/images
+val: valid/images
+test: test/images
+nc: 2
+names:
+- Bird
+- Drone
